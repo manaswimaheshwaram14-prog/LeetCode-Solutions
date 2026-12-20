@@ -12,6 +12,7 @@ My Python DSA practice and LeetCode solutions
 | [0033-search-in-rotated-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0066-plus-one](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -24,6 +25,7 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0066-plus-one](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
