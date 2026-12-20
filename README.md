@@ -10,6 +10,7 @@ My Python DSA practice and LeetCode solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
@@ -40,6 +41,7 @@ My Python DSA practice and LeetCode solutions
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
