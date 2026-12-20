@@ -25,6 +25,7 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0009-palindrome-number](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 ## String
 | Problem Name | Difficulty |
