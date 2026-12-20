@@ -27,6 +27,7 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0058-length-of-last-word](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
