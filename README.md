@@ -27,6 +27,7 @@ My Python DSA practice and LeetCode solutions
 | [0007-reverse-integer](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0069-sqrtx/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +46,7 @@ My Python DSA practice and LeetCode solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0069-sqrtx/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,4 +55,8 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
