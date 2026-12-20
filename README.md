@@ -7,12 +7,22 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 <!---LeetCode Topics End-->
