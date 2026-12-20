@@ -13,6 +13,7 @@ My Python DSA practice and LeetCode solutions
 | ------- | ------- |
 | [0001-two-sum](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,8 +22,10 @@ My Python DSA practice and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/manaswimaheshwaram14-prog/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
